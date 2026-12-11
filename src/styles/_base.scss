@@ -1,0 +1,25 @@
+$navy: #1b2140;
+$primary: #4f46e5;
+$primary-dark: #4338ca;
+$text: #1c2033;
+$muted: #6b7185;
+$border: #e4e6ef;
+$bg: #f4f5fa;
+$danger: #dc2626;
+$radius: 10px;
+
+$ok-bg: #dcfce7;   $ok-fg: #166534;
+$warn-bg: #fef3c7; $warn-fg: #92400e;
+$bad-bg: #fee2e2;  $bad-fg: #991b1b;
+
+@mixin flex($dir: row, $justify: flex-start, $align: stretch, $gap: 0) {
+  display: flex;
+  flex-direction: $dir;
+  justify-content: $justify;
+  align-items: $align;
+  gap: $gap;
+}
+
+@mixin mobile {
+  @media (max-width: 760px) { @content; }
+}

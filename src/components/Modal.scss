@@ -1,0 +1,19 @@
+@use '../styles/base' as *;
+
+.modal-overlay {
+  position: fixed; inset: 0; z-index: 1000; background: rgba($navy, .55);
+  @include flex(row, center, center);
+  padding: 20px;
+}
+.modal {
+  width: 100%; max-height: 90vh; background: #fff; border-radius: 16px;
+  @include flex(column);
+  box-shadow: 0 30px 80px rgba(0, 0, 0, .35);
+  &__head {
+    @include flex(row, space-between, center);
+    padding: 22px 28px; border-bottom: 1px solid $border;
+    h2 { margin: 0; font-size: 22px; }
+  }
+  &__x { border: 0; background: none; font-size: 30px; line-height: 1; cursor: pointer; color: $muted; }
+  &__body { padding: 24px 28px; overflow-y: auto; }
+}

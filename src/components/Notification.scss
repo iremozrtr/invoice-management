@@ -1,0 +1,14 @@
+@use '../styles/base' as *;
+
+.notifications {
+  position: fixed; top: 24px; right: 24px; z-index: 2000;
+  @include flex(column, flex-start, flex-end, 10px);
+}
+.notification {
+  padding: 14px 22px; border-radius: $radius; color: #fff; font-weight: 600;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, .2); animation: slide-in .2s ease-out;
+  &--success { background: #16a34a; }
+  &--error { background: $danger; }
+  &--info { background: $primary; }
+}
+@keyframes slide-in { from { transform: translateX(30px); opacity: 0; } to { transform: none; opacity: 1; } }

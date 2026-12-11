@@ -1,0 +1,235 @@
+{
+  "customers": [
+    {
+      "id": 1,
+      "name": "Anatolia Software Inc.",
+      "taxNo": "1234567890",
+      "email": "accounting@anatoliasoftware.com",
+      "phone": "0212 555 01 01",
+      "address": "Maslak, Istanbul"
+    },
+    {
+      "id": 2,
+      "name": "Marmara Logistics Ltd.",
+      "taxNo": "9876543210",
+      "email": "info@marmaralogistics.com",
+      "phone": "0224 555 02 02",
+      "address": "Nilüfer, Bursa"
+    },
+    {
+      "id": 3,
+      "name": "Aegean Foods Inc.",
+      "taxNo": "5551234567",
+      "email": "purchasing@aegeanfoods.com",
+      "phone": "0232 555 03 03",
+      "address": "Bornova, Izmir"
+    },
+    {
+      "id": 4,
+      "name": "BlueSky Trading Ltd.",
+      "taxNo": "4567890123",
+      "email": "info@blueskytrading.com",
+      "phone": "0312 555 05 05",
+      "address": "Çankaya, Ankara"
+    },
+    {
+      "id": 5,
+      "name": "Golden Bridge Construction",
+      "taxNo": "5678901234",
+      "email": "accounting@goldenbridge.com",
+      "phone": "0232 555 06 06",
+      "address": "Konak, Izmir"
+    },
+    {
+      "id": 6,
+      "name": "GreenLife Energy Ltd.",
+      "taxNo": "6789012345",
+      "email": "contact@greenlifeenergy.com",
+      "phone": "0242 555 07 07",
+      "address": "Muratpaşa, Antalya"
+    },
+    {
+      "name": "Nova Teknoloji",
+      "taxNo": "99999999999",
+      "email": "novatech@gmail.com",
+      "phone": "5444444444",
+      "address": "Şişli/İsanbul",
+      "id": 7
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "code": "PRD-001",
+      "name": "License - Annual Subscription",
+      "price": 12000,
+      "vatRate": 20
+    },
+    {
+      "id": 2,
+      "code": "PRD-002",
+      "name": "Consulting (Hour)",
+      "price": 1500,
+      "vatRate": 20
+    },
+    {
+      "id": 3,
+      "code": "PRD-003",
+      "name": "Setup Service",
+      "price": 4500,
+      "vatRate": 20
+    },
+    {
+      "id": 4,
+      "code": "PRD-004",
+      "name": "Training Book",
+      "price": 250,
+      "vatRate": 1
+    },
+    {
+      "id": 5,
+      "code": "PRD-005",
+      "name": "Food Package",
+      "price": 800,
+      "vatRate": 10
+    }
+  ],
+  "invoices": [
+    {
+      "id": 1,
+      "invoiceNo": "INV-2026-0001",
+      "customerId": 1,
+      "customerName": "Anatolia Software Inc.",
+      "date": "2026-11-02",
+      "dueDate": "2026-12-02",
+      "status": "Approved",
+      "lineItems": [
+        {
+          "productId": 1,
+          "productName": "License - Annual Subscription",
+          "quantity": 5,
+          "unitPrice": 12000,
+          "vatRate": 20
+        },
+        {
+          "productId": 3,
+          "productName": "Setup Service",
+          "quantity": 1,
+          "unitPrice": 4500,
+          "vatRate": 20
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "invoiceNo": "INV-2026-0002",
+      "customerId": 2,
+      "customerName": "Marmara Logistics Ltd.",
+      "date": "2026-11-18",
+      "dueDate": "2026-12-18",
+      "status": "Draft",
+      "lineItems": [
+        {
+          "productId": 2,
+          "productName": "Consulting (Hour)",
+          "quantity": 20,
+          "unitPrice": 1500,
+          "vatRate": 20
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "invoiceNo": "INV-2026-0003",
+      "customerId": 3,
+      "customerName": "Aegean Foods Inc.",
+      "date": "2026-10-05",
+      "dueDate": "2026-11-05",
+      "status": "Cancelled",
+      "lineItems": [
+        {
+          "productId": 5,
+          "productName": "Food Package",
+          "quantity": 40,
+          "unitPrice": 800,
+          "vatRate": 10
+        },
+        {
+          "productId": 4,
+          "productName": "Training Book",
+          "quantity": 10,
+          "unitPrice": 250,
+          "vatRate": 1
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "invoiceNo": "INV-2026-0004",
+      "customerId": 2,
+      "customerName": "Marmara Logistics Ltd.",
+      "date": "2026-12-09",
+      "dueDate": "2027-01-10",
+      "status": "Approved",
+      "lineItems": [
+        {
+          "productId": 1,
+          "productName": "License - Annual Subscription",
+          "quantity": 12,
+          "unitPrice": 12000,
+          "vatRate": 20
+        },
+        {
+          "productId": 5,
+          "productName": "Food Package",
+          "quantity": 1,
+          "unitPrice": 800,
+          "vatRate": 10
+        },
+        {
+          "productId": 3,
+          "productName": "Setup Service",
+          "quantity": 1,
+          "unitPrice": 4500,
+          "vatRate": 20
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "invoiceNo": "INV-2026-0005",
+      "customerId": 3,
+      "customerName": "Aegean Foods Inc.",
+      "date": "2026-12-10",
+      "dueDate": "2027-01-10",
+      "status": "Draft",
+      "lineItems": [
+        {
+          "productId": 5,
+          "productName": "Food Package",
+          "quantity": 10,
+          "unitPrice": 800,
+          "vatRate": 10
+        }
+      ]
+    },
+    {
+      "invoiceNo": "INV-2026-0006",
+      "customerId": 7,
+      "customerName": "Nova Teknoloji",
+      "date": "2026-12-08",
+      "dueDate": "2027-01-10",
+      "status": "Cancelled",
+      "lineItems": [
+        {
+          "productId": 2,
+          "productName": "Consulting (Hour)",
+          "quantity": 3,
+          "unitPrice": 1500,
+          "vatRate": 20
+        }
+      ],
+      "id": 6
+    }
+  ]
+}

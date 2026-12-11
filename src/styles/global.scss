@@ -1,0 +1,113 @@
+@use 'base' as *;
+
+*, *::before, *::after { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  color: $text;
+  background: #fff;
+  font-size: 16px;
+}
+
+button, input, select { font: inherit; color: inherit; }
+
+.topbar {
+  @include flex(row, flex-start, center, 14px);
+  background: $navy;
+  color: #fff;
+  padding: 22px 44px;
+  strong { font-size: 20px; }
+  span { font-size: 20px; opacity: .9; }
+}
+
+.page {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 36px 32px 60px;
+  @include mobile { padding: 24px 16px 48px; }
+}
+
+.page-head {
+  @include flex(row, space-between, flex-start, 16px);
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+  h1 { margin: 0 0 6px; font-size: 34px; letter-spacing: -.5px; }
+  p { margin: 0; color: $muted; font-size: 18px; }
+  .actions { @include flex(row, flex-end, center, 12px); }
+}
+
+.btn {
+  border: 1px solid $border;
+  background: #fff;
+  border-radius: $radius;
+  padding: 12px 22px;
+  font-size: 17px;
+  cursor: pointer;
+  transition: background .15s, box-shadow .15s;
+  white-space: nowrap;
+  &:hover:not(:disabled) { background: #f7f8fc; }
+  &:disabled { opacity: .55; cursor: not-allowed; }
+
+  &--primary {
+    background: $primary; border-color: $primary; color: #fff; font-weight: 600;
+    &:hover:not(:disabled) { background: $primary-dark; }
+  }
+  &--danger { color: $danger; border-color: #f3c4c4; &:hover:not(:disabled) { background: #fff5f5; } }
+  &--sm { padding: 8px 16px; font-size: 15px; }
+  &--ghost { border-color: transparent; }
+}
+
+.input {
+  width: 100%;
+  border: 1px solid $border;
+  border-radius: $radius;
+  background: #fff;
+  padding: 12px 16px;
+  font-size: 16px;
+  outline: none;
+  transition: border-color .15s, box-shadow .15s;
+  &:focus { border-color: $primary; box-shadow: 0 0 0 3px rgba($primary, .15); }
+  &::placeholder { color: #9aa0b4; }
+  &[readonly] { background: #f8f9fc; cursor: pointer; }
+  &--error { border-color: $danger; }
+}
+
+.field {
+  @include flex(column, flex-start, stretch, 6px);
+  min-width: 0;
+  label { font-size: 13px; font-weight: 700; letter-spacing: .5px; text-transform: uppercase; color: $muted; }
+  .error { color: $danger; font-size: 13px; }
+}
+
+.table-wrap {
+  border: 1px solid $border;
+  border-radius: 14px;
+  overflow-x: auto;
+  background: #fff;
+}
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  th {
+    text-align: left; font-size: 13px; letter-spacing: 1px; text-transform: uppercase;
+    color: $muted; padding: 20px 22px; border-bottom: 1px solid $border; white-space: nowrap;
+  }
+  td { padding: 22px; border-bottom: 1px solid $border; font-size: 17px; }
+  tr:last-child td { border-bottom: none; }
+  .num { text-align: right; }
+  .link { color: $primary; font-weight: 700; text-decoration: none; background: none; border: 0; padding: 0; cursor: pointer; font-size: inherit; }
+  .row-actions { @include flex(row, flex-end, center, 10px); }
+}
+
+.badge {
+  display: inline-block; padding: 6px 16px; border-radius: 999px; font-size: 14px; font-weight: 600;
+  &--ok { background: $ok-bg; color: $ok-fg; }
+  &--warn { background: $warn-bg; color: $warn-fg; }
+  &--bad { background: $bad-bg; color: $bad-fg; }
+}
+
+.state-box {
+  padding: 56px 20px; text-align: center; color: $muted; font-size: 17px;
+  &--error { color: $danger; }
+}
